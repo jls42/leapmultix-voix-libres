@@ -62,6 +62,10 @@ fichier :
 
 `clips/fr/marie-v1-3/1009navgsti.mp3` dit ainsi « Combien font 14 plus 10 ? ».
 
+**Attention aux calculs faux.** Le jeu pose des questions « vrai ou faux » : dans chaque langue, de
+nombreuses phrases annoncent donc volontairement un mauvais résultat (« 7 fois 8 égale 57 »). Vérifiez
+le calcul de `text` avant de réutiliser une phrase de ce genre.
+
 ## Licence
 
 Les clips, les index et les outils sont publiés sous licence **AGPL v3 ou ultérieure**, comme le jeu :

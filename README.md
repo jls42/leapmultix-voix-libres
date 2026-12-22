@@ -62,6 +62,10 @@ file:
 
 For example, `clips/en/sulafat-v1-1/100072jhmby.mp3` says “19 minus 11 equals 8”.
 
+**Watch out for wrong sums.** The game asks “true or false” questions, so in every language many
+phrases state a wrong result on purpose (“8 minus 3 equals 6”). Check the sum in `text` before reusing
+a phrase of this kind.
+
 ## Licence
 
 The clips, indexes and tools are released under the **AGPL v3 or later**, like the game: see
