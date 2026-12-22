@@ -1,0 +1,4 @@
+# Les sons sont dans les archives des « releases », pas dans l'historique de git
+/clips/
+/archives/
+__pycache__/
