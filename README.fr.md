@@ -6,6 +6,8 @@ Des voix enregistrées pour [LeapMultix](https://github.com/jls42/leapmultix), u
 publicité pour apprendre les tables de multiplication et le calcul mental :
 <!-- total -->10 langues, 123 639 clips, environ 99 heures de son<!-- /total -->.
 
+**⬇️ Les voix sont à télécharger dans les [Releases](https://github.com/jls42/leapmultix-voix-libres/releases)**, pas dans la liste des fichiers ci-dessus.
+
 **Ce sont des voix de synthèse**, produites avec des services d'intelligence artificielle. Ce ne sont
 pas des enregistrements de personnes. Merci de le dire aussi si vous les réutilisez.
 

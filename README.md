@@ -6,6 +6,8 @@ Recorded voices for [LeapMultix](https://github.com/jls42/leapmultix), a free, a
 learning times tables and mental arithmetic:
 <!-- total -->10 languages, 123,639 clips, about 99 hours of audio<!-- /total -->.
 
+**⬇️ Download the voices from the [Releases](https://github.com/jls42/leapmultix-voix-libres/releases)**, not from the file list above.
+
 **These are synthetic voices**, made with artificial intelligence services. They are not recordings of
 real people. Please say so too if you reuse them.
 
