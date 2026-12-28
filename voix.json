@@ -1,0 +1,149 @@
+{
+  "depot": "https://github.com/jls42/leapmultix-voix-libres",
+  "voix": [
+    {
+      "lang": "fr",
+      "voice": "marie",
+      "version": "marie-v1-3",
+      "provider": "mistral",
+      "clips": 10292,
+      "duration": 26289,
+      "archive": "leapmultix-voix-fr-marie-v1-3.zip",
+      "bytes": 216328503,
+      "sha256": "73c8533eda7302d5f6936061e71990ee7ef272d5af413e6f667f296ad434c170",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "fr",
+      "voice": "sulafat",
+      "version": "sulafat-v1-4",
+      "provider": "google",
+      "clips": 10292,
+      "duration": 26449,
+      "archive": "leapmultix-voix-fr-sulafat-v1-4.zip",
+      "bytes": 217496308,
+      "sha256": "01a2058d8b8c3f3e35e83b030acc067756f25bb5bc21689b96de74e2a5466b2d",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "en",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10291,
+      "duration": 26981,
+      "archive": "leapmultix-voix-en-sulafat-v1-1.zip",
+      "bytes": 221708930,
+      "sha256": "8b95334344ece336b368f5d43692882e2c1f8eb9d282086146e0dc9a2d1557af",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "en",
+      "voice": "jane",
+      "version": "jane-v1-1",
+      "provider": "mistral",
+      "clips": 10291,
+      "duration": 32260,
+      "archive": "leapmultix-voix-en-jane-v1-1.zip",
+      "bytes": 264041591,
+      "sha256": "2be81506f75b34454af9a4b7a64a18ab9300f054ed1906f17fc8a8454c381ca1",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "es",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10291,
+      "duration": 27448,
+      "archive": "leapmultix-voix-es-sulafat-v1-1.zip",
+      "bytes": 225636321,
+      "sha256": "79d19d7962d55aa289cc4becc128939bee4833ae10a3db30032fc1ed45beeb6c",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "pt",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10227,
+      "duration": 32017,
+      "archive": "leapmultix-voix-pt-sulafat-v1-1.zip",
+      "bytes": 262139019,
+      "sha256": "d19911db02b67a2d88014f1eba04183e012029589dc6587846a7c03ce3c67ff9",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "de",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10748,
+      "duration": 33802,
+      "archive": "leapmultix-voix-de-sulafat-v1-1.zip",
+      "bytes": 276766482,
+      "sha256": "2ce76a56b31a9e2f985820dbd61a7d79dd92a31508a835852ea8451d506259c8",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "it",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10227,
+      "duration": 26039,
+      "archive": "leapmultix-voix-it-sulafat-v1-1.zip",
+      "bytes": 214075675,
+      "sha256": "5b3c32a1ffda4b187543f83161a2e28d0a1307f778e5bc2060140c29cfc59a26",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "hi",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10299,
+      "duration": 27685,
+      "archive": "leapmultix-voix-hi-sulafat-v1-1.zip",
+      "bytes": 228259856,
+      "sha256": "c9345e6630ef680d4f80f0f93b3d6aa10d14ee45ecf66508c7713c067b85b6c0",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "ar",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10227,
+      "duration": 38525,
+      "archive": "leapmultix-voix-ar-sulafat-v1-1.zip",
+      "bytes": 314551944,
+      "sha256": "a6c29f779ef5ab4d7662f662593199806cccee9f596083a37d1544127edf4263",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "ja",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10227,
+      "duration": 27495,
+      "archive": "leapmultix-voix-ja-sulafat-v1-1.zip",
+      "bytes": 225929993,
+      "sha256": "386373569390e24af41397135857d39257460a39016bc7d7d1b044fd47a241dc",
+      "release": "v1.0.0"
+    },
+    {
+      "lang": "ko",
+      "voice": "sulafat",
+      "version": "sulafat-v1-1",
+      "provider": "google",
+      "clips": 10227,
+      "duration": 32582,
+      "archive": "leapmultix-voix-ko-sulafat-v1-1.zip",
+      "bytes": 266761964,
+      "sha256": "8c004a419ba788c1488fc1f8d22d1dfb71360d6a1916a37c536bdfb62279c1b6",
+      "release": "v1.0.0"
+    }
+  ]
+}
