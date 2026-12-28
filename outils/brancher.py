@@ -12,7 +12,14 @@ import re
 import shutil
 from pathlib import Path
 
-ORDRE = ("marie", "sulafat", "jane")  # la première trouvée est la voix par défaut de la langue
+CATALOGUE = Path(__file__).resolve().parent.parent / "voix.json"
+
+
+def rangs():
+    """L'ordre du menu du jeu, lu dans le catalogue : la première voix trouvée d'une langue est sa
+    voix par défaut. Une voix absente du catalogue passe après les autres."""
+    voix = json.loads(CATALOGUE.read_text("utf-8"))["voix"] if CATALOGUE.is_file() else []
+    return {(fiche["lang"], fiche["version"]): rang for rang, fiche in enumerate(voix)}
 
 
 def lire_index(fichier):
@@ -52,9 +59,9 @@ def main():
     if len(schemas) != 1:
         raise SystemExit("Ces voix n'ont pas toutes le même schéma d'index")
 
-    entrees = {}
+    entrees, ordre = {}, rangs()
     for langue, voix in sorted(langues.items()):
-        voix.sort(key=lambda v: ORDRE.index(v[0]["voice"]))
+        voix.sort(key=lambda v: (ordre.get((langue, v[0]["version"]), len(ordre)), v[0]["version"]))
         fiches = []
         for index, clips in voix:
             dossier = cible / langue / index["version"]
