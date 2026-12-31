@@ -82,8 +82,9 @@ The voices were generated with Google Cloud Text-to-Speech (Sulafat) and Mistral
 and Jane). Neither company is affiliated with this project. If you use their services yourself, their
 terms apply to that use.
 
-**Not** in this repository, and not covered by this licence: the French voice “Lucie”, the sound
-effects and the short introduction videos of the game's characters.
+**Not** in this repository, and not covered by this licence: the French voice “Lucie”. The game's sound
+effects and welcome videos are in the [game's repository](https://github.com/jls42/leapmultix), under the
+same licence as the game.
 
 ## When the game gets a new voice
 
@@ -100,3 +101,6 @@ python3 outils/preparer.py --refaire           # rebuilds every archive: the sam
 
 The catalogue [`voix.json`](voix.json) gives the release, size and checksum of each archive: scripts
 should read that file.
+
+The game's F-Droid app ships two of these voices in Opus, about three times lighter (the `-opus.zip`
+archives of v1.1.0). `outils/archiver_opus.py` rebuilds those archives, also byte for byte.
