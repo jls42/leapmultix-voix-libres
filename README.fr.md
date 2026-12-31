@@ -82,8 +82,9 @@ Les voix ont été générées avec Google Cloud Text-to-Speech (Sulafat) et Mis
 Jane). Ces deux entreprises ne sont pas associées au projet. Si vous utilisez vous-même leurs
 services, leurs conditions s'appliquent à cet usage.
 
-Ne sont **pas** dans ce dépôt, et ne sont pas couverts par cette licence : la voix française « Lucie »,
-les bruitages et les courtes vidéos d'introduction des personnages du jeu.
+N'est **pas** dans ce dépôt, et n'est pas couverte par cette licence : la voix française « Lucie ». Les
+bruitages et les vidéos d'accueil du jeu sont dans le [dépôt du jeu](https://github.com/jls42/leapmultix),
+sous la même licence que lui.
 
 ## Quand le jeu gagne une voix
 
@@ -99,3 +100,6 @@ python3 outils/preparer.py --refaire           # refait toutes les archives : le
 
 Le catalogue [`voix.json`](voix.json) donne, pour chaque archive, la « release » qui la porte, sa
 taille et son empreinte : c'est lui qu'un script doit lire.
+
+L'appli F-Droid du jeu embarque deux de ces voix en Opus, environ trois fois plus léger (archives
+`-opus.zip` de la v1.1.0). `outils/archiver_opus.py` refait ces archives, elles aussi à l'octet près.
